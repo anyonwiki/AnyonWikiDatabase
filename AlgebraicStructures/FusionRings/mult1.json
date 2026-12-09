@@ -294353,8 +294353,8 @@
       },
       "tex_names": {
         "group_like": null,
-        "miscellaneous": ["\\text{TY}( \\mathbb{Z}_3)","\\left[\\mathbb{Z}_{3} \\trianglelefteq \\mathbb{Z}_{3}\\right]_{ \\mathbf{1}|0}^{ \\text{Id}}","\\text{TY}(\\mathbb{Z}_3)"],
-        "physics": null,
+        "miscellaneous": ["\\text{TY}( \\mathbb{Z}_3)","\\left[\\mathbb{Z}_{3} \\trianglelefteq \\mathbb{Z}_{3}\\right]_{ \\mathbf{1}|0}^{ \\text{Id}}"],
+        "physics": ["\text{Potts}"],
         "quantum_group_like": null
       },
       "upper_central_series": [[[1,2,3,4],"d83ef6ea-812e-11f1-b14a-db63e8dbbc30"],[[1,2,3],"d824ec0a-812e-11f1-8aff-8740299055ca"],[[1],"d7fdd80e-812e-11f1-88b9-f33952cbf9ff"]],
