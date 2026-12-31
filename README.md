@@ -3,7 +3,7 @@
 # AnyonWikiDatabase
 
 This repository contains all data used by the anyonwiki. In particular, it provides
-* The 989 (braided) pivotal fusion categories which should encompass all multiplicity-free fusion categories up to rank 7
+* 1029 (braided) pivotal fusion categories up to rank 7
 * The 25000+ fusion rings including all multiplicity fusion rings up to rank 10
 * A dataset of LaTeX representations of algebraic numbers
 
@@ -47,37 +47,6 @@ The file qqb_tex_reps.json maps every string representing an algebraic number to
 
 ## Citing the database
 We would kindly ask you, if you use any data (which you could not get from another source) to cite the correct references. Every Fusion ring and category contains a field "references" and "software" that provides references to the papers and software leading to certain pieces of data. As the database grows and starts to include data from different sources, this is the fairest way to cite the relevant sources.
-
-At this moment it is still easy to determine which papers to cite. 
-* If you used any data on a fusion ring then we kindly ask you to cite
-  ```@article{vercleyen2023,
-    author = {Vercleyen, G. and Slingerland, J. K.},
-    title = {On low rank fusion rings},
-    journal = {Journal of Mathematical Physics},
-    volume = {64},
-    number = {9},
-    pages = {091703},
-    year = {2023},
-    month = {09},
-    issn = {0022-2488},
-    doi = {10.1063/5.0148848},
-    url = {https://doi.org/10.1063/5.0148848},
-    eprint = {https://pubs.aip.org/aip/jmp/article-pdf/doi/10.1063/5.0148848/18137703/091703_1_5.0148848.pdf}
-  }
-  ```
-* If you used any data on a fusion category then we kindly ask you to cite 
-  ```
-  @misc{vercleyen2024lowrankmultiplicityfreefusioncategories,
-      title={On Low-Rank Multiplicity-Free Fusion Categories}, 
-      author={Gert Vercleyen},
-      year={2024},
-      eprint={2405.20075},
-      archivePrefix={arXiv},
-      primaryClass={math-ph},
-      url={https://arxiv.org/abs/2405.20075}, 
-  }
-  ``` 
-  The relevant paper has been updated and accepted by Communications in Mathematical Physics but we're still awaiting publication.
 
 ## License
 The data is free for use for anyone but if you use it as part of a package we kindly remind you to read and copy the MIT license.
