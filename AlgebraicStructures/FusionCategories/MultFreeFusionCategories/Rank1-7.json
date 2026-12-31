@@ -1209645,7 +1209645,7 @@
       "is_modular": true,
       "is_pivotal": true,
       "is_spherical": true,
-      "is_unitary": true,
+      "is_unitary": false,
       "minimal_fields": null,
       "names": {
         "group_like": null,
@@ -1213249,7 +1213249,7 @@
       "is_modular": true,
       "is_pivotal": true,
       "is_spherical": true,
-      "is_unitary": true,
+      "is_unitary": false,
       "minimal_fields": null,
       "names": {
         "group_like": null,
@@ -1216853,7 +1216853,7 @@
       "is_modular": true,
       "is_pivotal": true,
       "is_spherical": true,
-      "is_unitary": true,
+      "is_unitary": false,
       "minimal_fields": null,
       "names": {
         "group_like": null,
@@ -1220457,7 +1220457,7 @@
       "is_modular": true,
       "is_pivotal": true,
       "is_spherical": true,
-      "is_unitary": true,
+      "is_unitary": false,
       "minimal_fields": null,
       "names": {
         "group_like": null,
