@@ -297694,7 +297694,16 @@
         "cycles": [[[4,5,6]],[[2,3],[5,6]]],
         "group": "S_{3}"
       },
-      "categorifications": ["37fa5888-97c6-11f1-aeef-d7180b2cef39","37fa5892-97c6-11f1-962e-338e640f73f6","37fa5892-97c6-11f1-9b3d-edbbd0ca4cba","37fa5892-97c6-11f1-a688-a96bb01a95e0"],
+      "categorifications": [
+        "37fa5888-97c6-11f1-aeef-d7180b2cef39",
+        "37fa5892-97c6-11f1-962e-338e640f73f6",
+        "37fa5892-97c6-11f1-9b3d-edbbd0ca4cba",
+        "37fa5892-97c6-11f1-a688-a96bb01a95e0",
+        "9ac9a6fa-0517-11f2-91b4-f5a728f9d96c", 
+        "e699ef7e-0517-11f2-8b35-69b2a091b7f2", 
+        "89bdf5bd-0517-11f2-8e37-0b4ab99506b8", 
+        "d6332efb-0517-11f2-9b34-b36bdf406898"
+      ],
       "characters": null,
       "formal_codegrees": null,
       "frobenius_perron_dimension": "117_-39_1__2",
